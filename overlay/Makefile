@@ -169,6 +169,7 @@ all: $(OUTPUT).ovl
 
 $(OUTPUT).ovl: $(OUTPUT).elf $(OUTPUT).nacp
 	@elf2nro $< $@ --nacp=$(OUTPUT).nacp
+	@printf 'ULTR' >> $@
 	@echo "built ... $(notdir $(OUTPUT).ovl)"
 
 $(OUTPUT).elf: $(OFILES)
